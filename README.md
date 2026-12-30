@@ -8,10 +8,11 @@ Live site: **https://ryan-ch.github.io/**
 
 - `index.html` — Page layout, hero, integration topology diagram, capabilities, approach, background, contact section, and case study modal.
 - `styles.css` — Responsive styling with dark/light theme support (persisted in `localStorage`).
-- `script.js` — `PROJECTS` data array (anonymized placeholder case studies), category filters, modal dialog, theme toggle, copy-email helper, and scroll animations.
+- `script.js` — `PROJECTS` data array, category filters, modal dialog, theme toggle, copy-email helper, and scroll animations.
+- `assets/` — Custom dark-slate editorial illustrations for each case study and the background section.
 - `.nojekyll` — Disables Jekyll processing so GitHub Pages serves static files directly.
 
-## Customizing Placeholder Projects
+## Customizing Case Studies
 
 Open `script.js` and edit the `PROJECTS` array. Each entry controls both the card grid and the detail modal:
 
