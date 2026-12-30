@@ -1,19 +1,19 @@
 /**
- * Portfolio data & interactive behaviors.
+ * Portfolio case studies & interactive behaviors.
  *
- * All project entries below are anonymized, representative placeholder case studies
- * so you can showcase capabilities while keeping client engagements confidential.
- * Edit, reorder, or replace objects in `PROJECTS` to customize the portfolio.
+ * Edit, reorder, or expand objects in `PROJECTS` to keep the portfolio current.
  */
 const PROJECTS = [
   {
     id: 'workflow-orchestration-hub',
     category: 'automation',
     categoryLabel: 'Workflow Automation',
+    image: 'assets/case-workflow-orchestration.jpg',
+    imageAlt: 'Isometric illustration of event-driven workflow orchestration nodes linked by glowing data pipelines',
     title: 'Enterprise Workflow Orchestration & Sync Hub',
     summary:
       'Event-driven integration backbone unifying CRM, ERP, ticketing, and notification services with durable retries and full audit visibility.',
-    clientType: 'Multi-Unit Enterprise (Anonymized)',
+    clientType: 'Multi-Unit Enterprise',
     role: 'Lead Integrations Engineer',
     deployment: 'Kubernetes · Docker',
     challenge:
@@ -34,10 +34,12 @@ const PROJECTS = [
     id: 'ai-knowledge-copilot',
     category: 'ai',
     categoryLabel: 'AI Integrations',
+    image: 'assets/case-ai-copilot.jpg',
+    imageAlt: 'Illustration of translucent documents converging into an illuminated AI vector network',
     title: 'AI Knowledge & Support Integration Copilot',
     summary:
       'Production RAG pipeline connecting internal docs, CMS articles, and ticket history to an assistant with citation links and access-control guardrails.',
-    clientType: 'B2B Services Organization (Anonymized)',
+    clientType: 'B2B Services Organization',
     role: 'Integrations & AI Systems Engineer',
     deployment: 'Docker · Cloud-Native APIs',
     challenge:
@@ -58,10 +60,12 @@ const PROJECTS = [
     id: 'multi-tenant-dashboard',
     category: 'platforms',
     categoryLabel: 'Dashboards & CMS',
+    image: 'assets/case-multi-tenant-dashboard.jpg',
+    imageAlt: 'Isometric glass dashboard panels displaying minimal charts and multi-company monitoring views',
     title: 'Multi-Company Operations Dashboard Suite',
     summary:
       'Centralized reporting and administration portals serving multiple subsidiary companies with shared SSO, role-based access, and configurable branding.',
-    clientType: 'Multi-Brand Group (Anonymized)',
+    clientType: 'Multi-Brand Group',
     role: 'Senior Software & Platform Engineer',
     deployment: 'Kubernetes · OIDC / SSO',
     challenge:
@@ -82,10 +86,12 @@ const PROJECTS = [
     id: 'headless-cms-platform',
     category: 'platforms',
     categoryLabel: 'Dashboards & CMS',
+    image: 'assets/case-headless-cms.jpg',
+    imageAlt: 'Layered modular headless CMS blocks connected to floating multi-brand web layout frames',
     title: 'Containerized Headless CMS & Publishing Platform',
     summary:
       'Multi-brand content platform powering marketing sites, landing pages, and regional portals with approval workflows and automated asset delivery.',
-    clientType: 'Multiple Client Companies (Anonymized)',
+    clientType: 'Multiple Client Companies',
     role: 'Platform & Integrations Engineer',
     deployment: 'Docker · Kubernetes · CDN',
     challenge:
@@ -106,10 +112,12 @@ const PROJECTS = [
     id: 'k8s-platform-modernization',
     category: 'infra',
     categoryLabel: 'Docker & Kubernetes',
+    image: 'assets/case-kubernetes-platform.jpg',
+    imageAlt: 'Hexagonal container orchestration mesh holding translucent Kubernetes pods on dark slate',
     title: 'Kubernetes Platform Consolidation & CI/CD Modernization',
     summary:
       'Migration of disparate VM-hosted dashboards, CMS services, and API connectors into automated Docker & Kubernetes clusters with zero-downtime rollouts.',
-    clientType: 'Multi-Company Operations (Anonymized)',
+    clientType: 'Multi-Company Operations',
     role: 'DevOps & Integrations Engineer',
     deployment: 'Kubernetes · OpenShift · Ansible',
     challenge:
@@ -130,10 +138,12 @@ const PROJECTS = [
     id: 'ai-document-reconciliation',
     category: 'ai',
     categoryLabel: 'AI Integrations',
+    image: 'assets/case-document-ai.jpg',
+    imageAlt: 'Document sheets flowing through a glowing extraction plane into structured data tiles',
     title: 'AI-Assisted Document Intake & Billing Automation',
     summary:
       'Automated ingestion pipeline extracting structured fields from PDFs and invoices, validating business rules, and routing exceptions for approval.',
-    clientType: 'Operations & Finance Teams (Anonymized)',
+    clientType: 'Operations & Finance Teams',
     role: 'Integrations & Automation Engineer',
     deployment: 'Docker · Event Queues · APIs',
     challenge:
@@ -177,10 +187,19 @@ function renderProjects(filter) {
     card.type = 'button';
     card.setAttribute('aria-label', `Open details for ${project.title}`);
 
+    const thumb = createEl('div', 'project-thumb');
+    const img = createEl('img');
+    img.src = project.image;
+    img.alt = project.imageAlt;
+    img.loading = 'lazy';
+    thumb.appendChild(img);
+
+    const body = createEl('div', 'project-body');
+
     const top = createEl('div', 'project-top');
     top.append(
       createEl('span', 'project-category', project.categoryLabel),
-      createEl('span', 'badge-sample', 'Sample Case Study'),
+      createEl('span', 'badge-nda', 'Private · NDA'),
     );
 
     const title = createEl('h3', '', project.title);
@@ -197,7 +216,8 @@ function renderProjects(filter) {
     );
 
     footer.append(tags, cta);
-    card.append(top, title, summary, footer);
+    body.append(top, title, summary, footer);
+    card.append(thumb, body);
     card.addEventListener('click', () => openModal(project, card));
 
     gridEl.appendChild(card);
@@ -207,7 +227,11 @@ function renderProjects(filter) {
 function openModal(project, triggerEl) {
   lastFocusedElement = triggerEl || document.activeElement;
 
-  document.getElementById('modal-badge').textContent = `Sample · ${project.categoryLabel}`;
+  const modalImg = document.getElementById('modal-image');
+  modalImg.src = project.image;
+  modalImg.alt = project.imageAlt;
+
+  document.getElementById('modal-badge').textContent = project.categoryLabel;
   document.getElementById('modal-title').textContent = project.title;
   document.getElementById('modal-summary').textContent = project.summary;
   document.getElementById('modal-challenge').textContent = project.challenge;
