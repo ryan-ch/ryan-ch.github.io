@@ -1,6 +1,6 @@
 # ryan-ch.github.io
 
-Personal portfolio site for **Ryan Hong Chin Choong** — Integrations Software Engineer with 10+ years of experience in system integrations, workflow automation, AI integrations, multi-company dashboards & CMS platforms, and Docker/Kubernetes operations.
+Personal portfolio site for **Ryan Hong** — Integrations Software Engineer with 10+ years of experience in system integrations, workflow automation, AI integrations, multi-company dashboards & CMS platforms, and Docker/Kubernetes operations.
 
 Live site: **https://ryan-ch.github.io/**
 
