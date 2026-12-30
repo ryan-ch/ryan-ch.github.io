@@ -304,6 +304,17 @@ a {
   background: var(--green-50);
 }
 
+.btn-whatsapp-alt {
+  background: var(--green-50);
+  color: var(--green-900);
+  border-color: var(--green-200);
+}
+
+.btn-whatsapp-alt:hover {
+  background: var(--green-100);
+  border-color: var(--green-600);
+}
+
 /* ==========================================================================
    Hero
    ========================================================================== */
