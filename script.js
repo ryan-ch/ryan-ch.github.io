@@ -643,6 +643,7 @@ renderApproachStep(0);
    Contact Topic Chips + Copy Email Toast
    ========================================================================== */
 const scopeChips = document.querySelectorAll('.scope-chip');
+const whatsappLink = document.getElementById('whatsapp-link');
 const mailtoLink = document.getElementById('mailto-link');
 const copyBtn = document.getElementById('copy-email');
 const copyLabel = document.getElementById('copy-email-label');
@@ -667,6 +668,10 @@ scopeChips.forEach((chip) => {
       `Hi Ryan,\n\nI'd love to discuss a ${topic} project. Here's a quick overview:\n`,
     );
     mailtoLink.href = `mailto:hongchinchoong@gmail.com?subject=${subject}&body=${body}`;
+    if (whatsappLink) {
+      const waText = encodeURIComponent(`Hi Ryan, I'd love to discuss a ${topic} project.`);
+      whatsappLink.href = `https://wa.me/60162090087?text=${waText}`;
+    }
   });
 });
 
