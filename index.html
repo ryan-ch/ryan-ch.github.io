@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ryan Hong — Integrations Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Ryan Hong Chin Choong, an Integrations Software Engineer with 10+ years of experience building workflow automation, AI integrations, multi-company dashboards, CMS platforms, and Docker/Kubernetes infrastructure."
+  />
+  <meta property="og:title" content="Ryan Hong — Integrations Software Engineer" />
+  <meta
+    property="og:description"
+    content="10+ years designing reliable system integrations, workflow automation, AI pipelines, and containerized dashboard & CMS platforms across multiple companies."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ryan-ch.github.io/" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1220'/%3E%3Cpath d='M9 22V10h5.5a4 4 0 0 1 2.2 7.3L22 22h-3.6l-4.5-4.3H12V22H9zm3-7h2.4a1.5 1.5 0 0 0 0-3H12v3z' fill='%2338bdf8'/%3E%3Ccircle cx='23.5' cy='9.5' r='2.5' fill='%2334d399'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ryan Hong home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="5" cy="12" r="2.5"></circle>
+            <circle cx="19" cy="6" r="2.5"></circle>
+            <circle cx="19" cy="18" r="2.5"></circle>
+            <path d="M7.5 11.1L16.5 6.9M7.5 12.9l9 4.2"></path>
+          </svg>
+        </span>
+        <span class="brand-text">ryan-ch<span class="accent">.dev</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#projects">Case Studies</a>
+        <a href="#approach">Approach</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav-cta">Get in Touch</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="icon-btn"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <svg class="icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for integration &amp; architecture engagements
+          </div>
+
+          <h1>
+            Connecting systems, automating workflows, and running
+            <span class="gradient-text">resilient platforms</span> at scale.
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Ryan Hong Chin Choong</strong>, an Integrations Software Engineer with
+            <strong>10+ years of experience</strong> building API ecosystems, AI-enabled workflows,
+            and containerized <strong>Docker &amp; Kubernetes</strong> platforms supporting multiple
+            dashboard and CMS applications across organizations.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              Explore Case Studies
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Discuss a Project</a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Core specialties">
+            <li>System &amp; API Integrations</li>
+            <li>Workflow Automation</li>
+            <li>AI Pipelines</li>
+            <li>Docker &amp; Kubernetes</li>
+            <li>Multi-Company Dashboards &amp; CMS</li>
+          </ul>
+        </div>
+
+        <aside class="hero-visual" aria-label="Illustrative integration architecture diagram">
+          <div class="arch-card">
+            <div class="arch-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono arch-title">integration-topology.svg</span>
+              <span class="badge-subtle">Production Pattern</span>
+            </div>
+
+            <svg class="arch-svg" viewBox="0 0 460 320" role="img" aria-labelledby="arch-svg-title">
+              <title id="arch-svg-title">High-level diagram connecting external SaaS, APIs, and AI models through an integration and orchestration layer running on Kubernetes to multi-tenant dashboards and CMS platforms.</title>
+              <defs>
+                <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+                  <stop offset="50%" stop-color="#38bdf8" stop-opacity="1" />
+                  <stop offset="100%" stop-color="#34d399" stop-opacity="0.85" />
+                </linearGradient>
+              </defs>
+
+              <!-- Outer K8s cluster boundary -->
+              <rect x="148" y="34" width="166" height="252" rx="14" class="svg-cluster" />
+              <text x="231" y="54" text-anchor="middle" class="svg-label-mono">KUBERNETES / DOCKER</text>
+
+              <!-- Connections left -> center -->
+              <path d="M112 78 C134 78, 134 114, 166 114" class="svg-line" />
+              <path d="M112 160 L166 160" class="svg-line" />
+              <path d="M112 242 C134 242, 134 206, 166 206" class="svg-line" />
+
+              <!-- Connections center -> right -->
+              <path d="M296 114 C326 114, 326 78, 348 78" class="svg-line svg-line-accent" />
+              <path d="M296 160 L348 160" class="svg-line svg-line-accent" />
+              <path d="M296 206 C326 206, 326 242, 348 242" class="svg-line svg-line-accent" />
+
+              <!-- Animated pulse dots -->
+              <circle r="3" fill="#38bdf8">
+                <animateMotion dur="3.2s" repeatCount="indefinite" path="M112 78 C134 78, 134 114, 166 114" />
+              </circle>
+              <circle r="3" fill="#38bdf8">
+                <animateMotion dur="2.6s" repeatCount="indefinite" path="M112 160 L166 160" />
+              </circle>
+              <circle r="3" fill="#34d399">
+                <animateMotion dur="2.9s" repeatCount="indefinite" path="M296 114 C326 114, 326 78, 348 78" />
+              </circle>
+              <circle r="3" fill="#34d399">
+                <animateMotion dur="3.4s" repeatCount="indefinite" path="M296 206 C326 206, 326 242, 348 242" />
+              </circle>
+
+              <!-- Left nodes (Sources) -->
+              <g transform="translate(14, 54)">
+                <rect width="98" height="48" rx="10" class="svg-node" />
+                <text x="49" y="22" text-anchor="middle" class="svg-node-title">ERP / CRM</text>
+                <text x="49" y="37" text-anchor="middle" class="svg-node-sub">REST · Webhooks</text>
+              </g>
+              <g transform="translate(14, 136)">
+                <rect width="98" height="48" rx="10" class="svg-node" />
+                <text x="49" y="22" text-anchor="middle" class="svg-node-title">LLM / AI APIs</text>
+                <text x="49" y="37" text-anchor="middle" class="svg-node-sub">RAG · Extraction</text>
+              </g>
+              <g transform="translate(14, 218)">
+                <rect width="98" height="48" rx="10" class="svg-node" />
+                <text x="49" y="22" text-anchor="middle" class="svg-node-title">Identity (SSO)</text>
+                <text x="49" y="37" text-anchor="middle" class="svg-node-sub">OIDC · RBAC</text>
+              </g>
+
+              <!-- Center nodes (Orchestration core) -->
+              <g transform="translate(166, 86)">
+                <rect width="130" height="44" rx="10" class="svg-node svg-node-core" />
+                <text x="65" y="19" text-anchor="middle" class="svg-node-title">API Gateway</text>
+                <text x="65" y="33" text-anchor="middle" class="svg-node-sub">Auth · Rate Limit</text>
+              </g>
+              <g transform="translate(166, 138)">
+                <rect width="130" height="44" rx="10" class="svg-node svg-node-core" />
+                <text x="65" y="19" text-anchor="middle" class="svg-node-title">Workflow Engine</text>
+                <text x="65" y="33" text-anchor="middle" class="svg-node-sub">Retries · Queues</text>
+              </g>
+              <g transform="translate(166, 190)">
+                <rect width="130" height="44" rx="10" class="svg-node svg-node-core" />
+                <text x="65" y="19" text-anchor="middle" class="svg-node-title">AI Connectors</text>
+                <text x="65" y="33" text-anchor="middle" class="svg-node-sub">Guardrails · Eval</text>
+              </g>
+              <text x="231" y="264" text-anchor="middle" class="svg-label-muted">Observability · CI/CD · IaC</text>
+
+              <!-- Right nodes (Apps) -->
+              <g transform="translate(348, 54)">
+                <rect width="98" height="48" rx="10" class="svg-node svg-node-out" />
+                <text x="49" y="22" text-anchor="middle" class="svg-node-title">Dashboards</text>
+                <text x="49" y="37" text-anchor="middle" class="svg-node-sub">Multi-Company</text>
+              </g>
+              <g transform="translate(348, 136)">
+                <rect width="98" height="48" rx="10" class="svg-node svg-node-out" />
+                <text x="49" y="22" text-anchor="middle" class="svg-node-title">Headless CMS</text>
+                <text x="49" y="37" text-anchor="middle" class="svg-node-sub">Multi-Brand</text>
+              </g>
+              <g transform="translate(348, 218)">
+                <rect width="98" height="48" rx="10" class="svg-node svg-node-out" />
+                <text x="49" y="22" text-anchor="middle" class="svg-node-title">Alerts &amp; Sync</text>
+                <text x="49" y="37" text-anchor="middle" class="svg-node-sub">Audit · Webhooks</text>
+              </g>
+            </svg>
+
+            <div class="arch-card-footer">
+              <div class="arch-stat">
+                <span class="mono arch-stat-val">10+ yrs</span>
+                <span class="arch-stat-lbl">Delivery</span>
+              </div>
+              <div class="arch-stat">
+                <span class="mono arch-stat-val">Multi-Org</span>
+                <span class="arch-stat-lbl">CMS &amp; Portals</span>
+              </div>
+              <div class="arch-stat">
+                <span class="mono arch-stat-val">K8s</span>
+                <span class="arch-stat-lbl">Orchestrated</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Metrics strip -->
+    <section class="metrics" aria-label="Experience highlights">
+      <div class="container metrics-grid">
+        <div class="metric-item reveal">
+          <div class="metric-value">10+</div>
+          <div class="metric-label">Years of hands-on software engineering &amp; systems integration</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-value">Multi-Tenant</div>
+          <div class="metric-label">Dashboard &amp; CMS applications operated across multiple companies</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-value">Cloud-Native</div>
+          <div class="metric-label">Production Docker, Kubernetes &amp; OpenShift delivery pipelines</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-value">AI-Ready</div>
+          <div class="metric-label">Practical workflow automation, LLM integrations &amp; API connectors</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Capabilities</span>
+          <h2>End-to-end engineering from integration layer to cluster operations</h2>
+          <p>
+            Most client systems are already built—the real leverage is connecting them reliably,
+            automating manual bottlenecks, and running everything cleanly in production.
+          </p>
+        </div>
+
+        <div class="cap-grid">
+          <article class="card cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </div>
+            <h3>System Integrations &amp; APIs</h3>
+            <p>
+              Designing fault-tolerant connectors between ERPs, CRMs, payment providers,
+              internal microservices, and identity systems—with idempotency, retries, and clean contracts.
+            </p>
+            <ul class="tag-list">
+              <li>REST / GraphQL</li>
+              <li>Webhooks</li>
+              <li>Message Queues</li>
+              <li>SSO / OIDC</li>
+              <li>Keycloak</li>
+              <li>API Gateways</li>
+            </ul>
+          </article>
+
+          <article class="card cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="6" rx="2"></rect>
+                <rect x="3" y="14" width="18" height="6" rx="2"></rect>
+                <circle cx="7" cy="7" r="1"></circle>
+                <circle cx="7" cy="17" r="1"></circle>
+              </svg>
+            </div>
+            <h3>Docker, Kubernetes &amp; Platform Ops</h3>
+            <p>
+              Containerizing legacy and modern workloads, automating rollouts and configuration,
+              and keeping multi-company production clusters observable, secure, and cost-efficient.
+            </p>
+            <ul class="tag-list">
+              <li>Docker</li>
+              <li>Kubernetes</li>
+              <li>OpenShift</li>
+              <li>Ansible</li>
+              <li>CI/CD</li>
+              <li>AWS &amp; GCP</li>
+            </ul>
+          </article>
+
+          <article class="card cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+              </svg>
+            </div>
+            <h3>Multi-Company Dashboards &amp; CMS</h3>
+            <p>
+              Building and managing administrative dashboards, customer portals, and headless CMS
+              applications across multiple brands and tenants with strict RBAC and clean UX.
+            </p>
+            <ul class="tag-list">
+              <li>Admin Dashboards</li>
+              <li>Headless CMS</li>
+              <li>Multi-Tenancy</li>
+              <li>RBAC</li>
+              <li>.NET Core</li>
+              <li>TypeScript / Angular</li>
+            </ul>
+          </article>
+
+          <article class="card cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"></path>
+                <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"></path>
+              </svg>
+            </div>
+            <h3>Workflow Automation &amp; AI Integrations</h3>
+            <p>
+              Replacing brittle manual handoffs with durable orchestrated workflows and practical
+              AI integrations—document extraction, internal knowledge search, and human-in-the-loop approvals.
+            </p>
+            <ul class="tag-list">
+              <li>Workflow Orchestration</li>
+              <li>LLM Integrations</li>
+              <li>RAG Pipelines</li>
+              <li>Document AI</li>
+              <li>Event-Driven</li>
+              <li>Audit Logging</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Representative Case Studies -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Selected Work</span>
+          <h2>Representative integration &amp; platform case studies</h2>
+          <p>
+            My production engagements are private and under client confidentiality. The projects
+            below are <strong>anonymized, representative examples</strong> illustrating the types
+            of workflow automation, AI integration, and multi-tenant platform work I deliver.
+          </p>
+        </div>
+
+        <div class="disclaimer-banner reveal" role="note">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 16v-4M12 8h.01"></path>
+          </svg>
+          <span>
+            <strong>Representative engagements:</strong> Production client systems are private under NDA.
+            The case studies below illustrate typical architectures and outcomes—deeper walkthroughs
+            are available on request.
+          </span>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter case studies by category">
+          <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All (6)</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="automation">Workflow Automation</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="ai">AI Integrations</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="platforms">Dashboards &amp; CMS</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="infra">Docker &amp; Kubernetes</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <!-- Cards rendered dynamically from PROJECTS in script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach -->
+    <section class="section" id="approach">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">How I Work</span>
+          <h2>Pragmatic delivery built for maintainability</h2>
+          <p>
+            Reliable integrations don’t just work on demo day—they stay easy to monitor, debug,
+            and extend long after launch.
+          </p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step reveal">
+            <span class="step-num mono">01</span>
+            <h3>System Mapping &amp; Discovery</h3>
+            <p>
+              Audit existing APIs, CMS/dashboard boundaries, data ownership, failure modes, and
+              compliance requirements before writing integration code.
+            </p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num mono">02</span>
+            <h3>Contract &amp; Resilience Design</h3>
+            <p>
+              Define typed schemas, webhook verification, idempotency keys, retry/backoff policies,
+              and human-in-the-loop escalation paths for AI and business workflows.
+            </p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num mono">03</span>
+            <h3>Containerized Build &amp; CI/CD</h3>
+            <p>
+              Ship services as clean Docker images deployed onto Kubernetes/OpenShift with
+              automated pipelines, secrets management, and environment parity.
+            </p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num mono">04</span>
+            <h3>Observability &amp; Handover</h3>
+            <p>
+              Deliver structured logging, alerting, runbooks, and architecture documentation so
+              your internal teams can operate confidently across every company tenant.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Experience & Background -->
+    <section class="section section-alt" id="experience">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="section-kicker">Background</span>
+          <h2>A decade bridging software engineering and platform operations</h2>
+          <p>
+            Over the past 10+ years, I’ve focused on the connective tissue that keeps businesses
+            running smoothly: integrating heterogeneous systems, modernizing legacy services into
+            containers, and operating shared dashboard and CMS ecosystems serving multiple companies.
+          </p>
+          <p>
+            Whether partnering with a product team to embed reliable AI workflows or working with
+            operations leaders to consolidate fragmented admin portals onto Kubernetes, I prioritize
+            clear communication, predictable releases, and production durability.
+          </p>
+        </div>
+
+        <div class="timeline reveal" aria-label="Career focus areas">
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta mono">Current Focus</div>
+            <h3>Integrations, Workflow Automation &amp; AI</h3>
+            <p>
+              Architecting event-driven connectors, durable workflow orchestration, and practical
+              LLM-backed integrations grounded in enterprise data and auditability.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta mono">Platform Engineering</div>
+            <h3>Multi-Company Dashboards &amp; CMS Operations</h3>
+            <p>
+              Running and evolving multiple containerized dashboard and CMS applications across
+              organizations with Docker, Kubernetes/OpenShift, SSO, and Infrastructure as Code.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta mono">10+ Years Foundation</div>
+            <h3>Full-Stack &amp; Microservices Development</h3>
+            <p>
+              Building backend APIs, web frontends, message connectors, and CI/CD pipelines across
+              cloud environments including AWS and Google Cloud.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="section-kicker">Contact</span>
+            <h2>Let’s simplify your next integration or platform project</h2>
+            <p>
+              Looking to automate manual workflows, integrate AI safely into existing systems,
+              or stabilize multi-company dashboards and CMS deployments on Kubernetes? Send a note
+              with a short overview of your stack and goals.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-lg" href="mailto:hongchinchoong@gmail.com?subject=Integration%20%2F%20Portfolio%20Inquiry">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="M22 6l-10 7L2 6"></path>
+              </svg>
+              hongchinchoong@gmail.com
+            </a>
+
+            <div class="contact-sub-actions">
+              <button class="btn btn-secondary" type="button" id="copy-email" data-email="hongchinchoong@gmail.com">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copy-email-label">Copy email</span>
+              </button>
+
+              <a class="btn btn-secondary" href="https://github.com/ryan-ch" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.97 3.22 9.18 7.69 10.67.56.1.77-.24.77-.54 0-.27-.01-1.15-.02-2.08-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1.01 1.72 2.64 1.22 3.28.94.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.65 0c2.15-1.45 3.1-1.15 3.1-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.64 5.27-5.15 5.55.4.35.76 1.03.76 2.08 0 1.5-.01 2.71-.01 3.08 0 .3.2.65.78.54 4.46-1.49 7.68-5.7 7.68-10.67C23.25 5.48 18.27.5 12 .5z"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Ryan Hong Chin Choong. Built as a fast, static GitHub Pages portfolio.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Case study detail modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-summary"
+    >
+      <div class="modal-header">
+        <div>
+          <span class="badge-sample" id="modal-badge">Representative Sample</span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button class="icon-btn" id="modal-close" type="button" aria-label="Close case study details">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <div class="modal-meta-row" id="modal-meta"></div>
+
+        <div class="modal-section">
+          <h4>Challenge</h4>
+          <p id="modal-challenge"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Architecture &amp; Approach</h4>
+          <ul id="modal-approach"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Expected / Representative Outcomes</h4>
+          <ul id="modal-outcomes"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Stack &amp; Patterns</h4>
+          <ul class="tag-list" id="modal-tags"></ul>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <span class="modal-note">Anonymized placeholder case study — live demos available on request under NDA.</span>
+        <a class="btn btn-primary" href="#contact" id="modal-contact">Discuss a similar project</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
