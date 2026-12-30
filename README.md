@@ -6,10 +6,10 @@ Live site: **https://ryan-ch.github.io/**
 
 ## Structure
 
-- `index.html` — Page layout, hero, integration topology diagram, capabilities, approach, background, contact section, and case study modal.
-- `styles.css` — Responsive styling with dark/light theme support (persisted in `localStorage`).
-- `script.js` — `PROJECTS` data array, category filters, modal dialog, theme toggle, copy-email helper, and scroll animations.
-- `assets/` — Custom dark-slate editorial illustrations for each case study and the background section.
+- `index.html` — Page layout, interactive architecture explorer, workflow simulator, capabilities, approach stepper, background, contact section, and case study modal.
+- `styles.css` — Crisp white and emerald green design system with cursor spotlights, scroll progress, and responsive layout.
+- `script.js` — Interactive architecture nodes, workflow simulation scenarios, `PROJECTS` data array, category filters, modal Prev/Next navigation, approach stepper, and prefilled email topic chips.
+- `assets/` — Custom white-and-emerald vector illustrations (`.svg`) for the hero, workflow/platform sections, contact card, and every case study.
 - `.nojekyll` — Disables Jekyll processing so GitHub Pages serves static files directly.
 
 ## Customizing Case Studies
