@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Four-stage engineering delivery illustration">
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9fefb"/>
+      <stop offset="55%" stop-color="#eefbf4"/>
+      <stop offset="100%" stop-color="#e3f7ec"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="75%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="20%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="emLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7f3d0"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="glassTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#dcfce7" stop-opacity="0.86"/>
+    </linearGradient>
+    <linearGradient id="glassLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d1fae5" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="glassRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#bbf7d0" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#065f46" flood-opacity="0.14"/>
+    </filter>
+    <filter id="shadowSm" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#065f46" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#059669" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <rect width="800" height="450" fill="url(#glow1)"/>
+  <rect width="800" height="450" fill="url(#glow2)"/>
+
+  <path d="M80 390 L720 390" stroke="#a7f3d0" stroke-width="2"/>
+  <path d="M175 266 Q250.0 182 325 216" fill="none" stroke="#059669" stroke-width="2.2" stroke-dasharray="6 5"/><path d="M325 216 Q400.0 132 475 166" fill="none" stroke="#059669" stroke-width="2.2" stroke-dasharray="6 5"/><path d="M475 166 Q550.0 80 625 114" fill="none" stroke="#059669" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <g filter="url(#shadowSm)"><polygon points="119,300 175,328 175,370 119,342" fill="url(#glassLeft)" stroke="#6ee7b7" stroke-width="1.2" stroke-linejoin="round"/><polygon points="231,300 175,328 175,370 231,342" fill="url(#glassRight)" stroke="#6ee7b7" stroke-width="1.2" stroke-linejoin="round"/><polygon points="175,272 231,300 175,328 119,300" fill="url(#glassTop)" stroke="#6ee7b7" stroke-width="1.2" stroke-linejoin="round"/></g><circle cx="175" cy="284" r="7" fill="#047857" stroke="#ffffff" stroke-width="2.5"/><g filter="url(#shadowSm)"><polygon points="269,250 325,278 325,336 269,308" fill="url(#glassLeft)" stroke="#6ee7b7" stroke-width="1.2" stroke-linejoin="round"/><polygon points="381,250 325,278 325,336 381,308" fill="url(#glassRight)" stroke="#6ee7b7" stroke-width="1.2" stroke-linejoin="round"/><polygon points="325,222 381,250 325,278 269,250" fill="url(#glassTop)" stroke="#6ee7b7" stroke-width="1.2" stroke-linejoin="round"/></g><circle cx="325" cy="234" r="7" fill="#047857" stroke="#ffffff" stroke-width="2.5"/><g filter="url(#shadowSm)"><polygon points="419,200 475,228 475,302 419,274" fill="url(#glassLeft)" stroke="#6ee7b7" stroke-width="1.2" stroke-linejoin="round"/><polygon points="531,200 475,228 475,302 531,274" fill="url(#glassRight)" stroke="#6ee7b7" stroke-width="1.2" stroke-linejoin="round"/><polygon points="475,172 531,200 475,228 419,200" fill="url(#glassTop)" stroke="#6ee7b7" stroke-width="1.2" stroke-linejoin="round"/></g><circle cx="475" cy="184" r="7" fill="#047857" stroke="#ffffff" stroke-width="2.5"/><g filter="url(#shadowSm)"><polygon points="569,148 625,176 625,266 569,238" fill="#065f46" stroke="#047857" stroke-width="1.2" stroke-linejoin="round"/><polygon points="681,148 625,176 625,266 681,238" fill="#047857" stroke="#047857" stroke-width="1.2" stroke-linejoin="round"/><polygon points="625,120 681,148 625,176 569,148" fill="url(#emGrad)" stroke="#047857" stroke-width="1.2" stroke-linejoin="round"/></g><circle cx="625" cy="132" r="7" fill="#34d399" stroke="#ffffff" stroke-width="2.5"/>
+
+</svg>
