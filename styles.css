@@ -689,24 +689,6 @@ html[data-theme='light'] .icon-sun {
 /* ==========================================================================
    Projects & Filters
    ========================================================================== */
-.disclaimer-banner {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.8rem 1.05rem;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-strong);
-  background: var(--accent-bg);
-  color: var(--text-soft);
-  font-size: 0.88rem;
-  margin-bottom: 1.75rem;
-}
-
-.disclaimer-banner svg {
-  flex-shrink: 0;
-  color: var(--accent);
-}
-
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -748,10 +730,39 @@ html[data-theme='light'] .icon-sun {
   display: flex;
   flex-direction: column;
   height: 100%;
+  padding: 0;
+  overflow: hidden;
   cursor: pointer;
   text-align: left;
   font: inherit;
   color: inherit;
+}
+
+.project-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  overflow: hidden;
+  background: var(--bg-alt);
+  border-bottom: 1px solid var(--border);
+}
+
+.project-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-card:hover .project-thumb img {
+  transform: scale(1.04);
+}
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.35rem 1.45rem 1.45rem;
 }
 
 .project-top {
@@ -759,7 +770,7 @@ html[data-theme='light'] .icon-sun {
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
-  margin-bottom: 0.95rem;
+  margin-bottom: 0.85rem;
 }
 
 .project-category {
@@ -771,7 +782,7 @@ html[data-theme='light'] .icon-sun {
   color: var(--accent);
 }
 
-.badge-sample {
+.badge-nda {
   font-size: 0.68rem;
   font-weight: 600;
   padding: 0.18rem 0.52rem;
@@ -876,6 +887,21 @@ html[data-theme='light'] .icon-sun {
 
 .about-copy p + p {
   margin-top: 1rem;
+}
+
+.about-visual {
+  margin: 1.75rem 0 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.about-visual img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
 .timeline {
@@ -1028,6 +1054,20 @@ html[data-theme='light'] .icon-sun {
 
 .modal-body {
   padding: 1.4rem 1.75rem;
+}
+
+.modal-media {
+  margin-bottom: 1.25rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-alt);
+}
+
+.modal-media img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
 .modal-summary {
